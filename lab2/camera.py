@@ -6,7 +6,7 @@ from pathlib import Path
 folder = Path(__file__).parent
 (folder.parent / "results").mkdir(exist_ok=True)
 
-# Подключение веб-камеры    
+# Подключение веб-камеры
 cap = cv2.VideoCapture(0)
 
 # Диапазон черного цвета в HSV
